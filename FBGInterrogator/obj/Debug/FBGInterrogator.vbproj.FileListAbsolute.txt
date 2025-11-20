@@ -1,0 +1,675 @@
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\VIKAS\Desktop\unnati\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.exe.config
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
+C:\Users\acer\Desktop\FBGInterrogator\FBGInterrogator\obj\Debug\FBGInterrogator.Form1.resources
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.Form1.resources
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\FBGInterrogator - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInterrogator.Form1.resources
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\FBG\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.Form1.resources
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\obj\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ClosedXML.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ClosedXML.Parser.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ExcelNumberFormat.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\RBush.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SixLabors.Fonts.dll
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ClosedXML.pdb
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ClosedXML.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ClosedXML.Parser.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\ExcelNumberFormat.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\RBush.xml
+C:\Users\ACER\Desktop\21 evening\FBGInterrogator\bin\Debug\SixLabors.Fonts.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ClosedXML.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ClosedXML.Parser.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ExcelNumberFormat.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\RBush.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SixLabors.Fonts.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ClosedXML.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ClosedXML.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ClosedXML.Parser.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ExcelNumberFormat.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\RBush.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SixLabors.Fonts.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.Form1.resources
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\21 evening - Copy (3)\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ClosedXML.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ClosedXML.Parser.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ExcelNumberFormat.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\RBush.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SixLabors.Fonts.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ClosedXML.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ClosedXML.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ClosedXML.Parser.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ExcelNumberFormat.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\RBush.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SixLabors.Fonts.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.Form1.resources
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error\FBGInterrogator\obj\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ClosedXML.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ClosedXML.Parser.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ExcelNumberFormat.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\RBush.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SixLabors.Fonts.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ClosedXML.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ClosedXML.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ClosedXML.Parser.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ExcelNumberFormat.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\RBush.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SixLabors.Fonts.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.Form1.resources
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\coloured csv(try) error - Copy\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\libSkiaSharp.dylib
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\arm\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\arm64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\musl-x64\libHarfBuzzSharp.so
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\arm\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\arm64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\musl-x64\libSkiaSharp.so
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\FBGInterrogator.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ClosedXML.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ClosedXML.Parser.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ExcelNumberFormat.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\OpenTK.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\RBush.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ScottPlot.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ScottPlot.WinForms.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SixLabors.Fonts.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Buffers.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Drawing.Common.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Memory.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.ValueTuple.dll
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ClosedXML.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ClosedXML.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ClosedXML.Parser.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ExcelNumberFormat.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\HarfBuzzSharp.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\Microsoft.Bcl.HashCode.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\OpenTK.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\OpenTK.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\OpenTK.GLControl.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\RBush.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ScottPlot.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\ScottPlot.WinForms.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SixLabors.Fonts.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.HarfBuzz.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.Desktop.Common.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.pdb
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\SkiaSharp.Views.WindowsForms.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Buffers.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Memory.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\bin\Debug\System.ValueTuple.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.AssemblyReference.cache
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.exe.config
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.Form1.resources
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.Resources.resources
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.GenerateResource.cache
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.vbproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInter.1DD3BCD6.Up2Date
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.exe
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.xml
+C:\Users\ACER\Desktop\FBG Interrogator\FBGInterrogator\obj\Debug\FBGInterrogator.pdb
